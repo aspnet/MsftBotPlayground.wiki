@@ -1,0 +1,1 @@
+* When doing events based on comments, the "Title contains..." condition applies to the **body** of the comment.
